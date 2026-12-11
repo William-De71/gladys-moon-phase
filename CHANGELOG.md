@@ -5,6 +5,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/). This file is generated at
 each release from the Conventional Commits: do not edit it by hand.
 
+## [1.2.2] - 2026-12-11
+
+### Fixed
+
+- make the manifest inside the image readable by Gladys ([b7b83e8](https://github.com/William-De71/gladys-moon-phase/commit/b7b83e8de4d8d4fdda660dec3585ab33bdabbc7d))
+
 ## [1.2.1] - 2026-11-24
 
 No user-facing change.
@@ -38,6 +44,7 @@ No user-facing change.
 
 * moon phase dashboard widget ([b2b3829](https://github.com/William-De71/gladys-moon-phase/commit/b2b38291b837c3ccb90068ea93926e0c1ea52e26)), references [GladysAssistant/Gladys#2990](https://github.com/GladysAssistant/Gladys/issues/2990)
 
+[1.2.2]: https://github.com/William-De71/gladys-moon-phase/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/William-De71/gladys-moon-phase/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/William-De71/gladys-moon-phase/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/William-De71/gladys-moon-phase/compare/v1.1.0...v1.1.1
